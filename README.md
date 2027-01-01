@@ -33,6 +33,18 @@ The wiki is agent-authored but plugin-managed:
   a short note tells the model to consult `.gray/wiki/index.md` before
   deep exploration, and flags a staged-but-uncommitted run.
 
+## Repo map
+
+`gray plugin enable openwiki/archify` adds the former `archify` plugin:
+
+- **`archify({path?, depth?, out?})`** reads the repo's imports (Rust, JS and
+  TS, Python, Go, C and C++, Java, Kotlin), up to 500 files, and writes one
+  HTML page with a file tree and a module graph. Default `./archify.html`.
+- **`archify_prompt({question, path?, depth?})`** returns the same map as a
+  short outline for the model.
+
+Anyone who had `archify` keeps it: updating moves them here with that part on.
+
 ## Install / register
 
 ```sh
